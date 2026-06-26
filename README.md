@@ -1,8 +1,8 @@
 # pwdmgr
 ## author: akim
 
-> **"The only real security that a man will have in this world is a reserve of
-> knowledge, experience, and ability."** - Henry Ford
+> *"The only real security that a man will have in this world is a reserve of
+> knowledge, experience, and ability."* - Henry Ford
 
 ### description
 a password manager written in c stored using sqlite locally. a performant password
